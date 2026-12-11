@@ -55,6 +55,11 @@ I am an Informatics student passionate about technology and software development
 ## `05 / CONNECT WITH ME`
 
 <div align="center">
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/DekhaRohansyah/DekhaRohansyah/output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man Contribution Graph"/>
+
+</div>
 
 <a href="https://github.com/DekhaRohansyah">
 <img src="https://img.shields.io/badge/GitHub-DekhaRohansyah-181717?style=for-the-badge&logo=github" />
