@@ -1,64 +1,73 @@
-# Hi, I'm Dekha Rohansyah 👋
+ <div align="center">
 
-### Informatics Student | Web Developer | Tech Enthusiast
+<img src="assets/gemini-svg.svg" width="100%" alt="Dekha Cyberpunk Banner"/>
 
-I'm an Informatics student passionate about technology, software development, and creating digital experiences. I enjoy exploring new technologies, building web applications, and continuously improving my programming skills.
+# 𝘿𝙀𝙆𝙃𝘼 𝙍𝙊𝙃𝘼𝙉𝙎𝙔𝘼𝙃
 
----
+### `Informatics Student | Web Developer | Tech Enthusiast`
 
-### 🚀 About Me
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=A970FF&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub+Profile!;Building+Ideas+into+Digital+Experiences;Learning+%26+Exploring+New+Technologies" />
 
-- 🎓 Informatics Engineering Student
-- 💻 Interested in Web Development & Software Engineering
-- 🌱 Currently learning and exploring new technologies
-- 🎨 Interested in UI/UX Design and Creative Web Experiences
-- ⚡ Always curious about technology and innovation
+</div>
 
 ---
 
-### 🛠️ Tech Stack
+## `01 / ABOUT ME`
 
-**Languages & Development**
+```yaml
+Name       : Dekha Rohansyah
+Role       : Informatics Student
+Focus      : Web Development & Programming
+Interests  : Technology, UI/UX, Artificial Intelligence
+Currently  : Learning, Building, and Exploring
+```
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+I am an Informatics student passionate about technology and software development. I enjoy exploring new technologies, building digital projects, and continuously improving my programming skills.
 
-**Database & Tools**
+## `02 / TECH STACK`
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,php,python,mysql,git,github,vscode&theme=dark" />
+
+</div>
+
+## `03 / FEATURED PROJECTS`
+
+| Project | Description |
+|---|---|
+| **Banana Ripeness Detection** | Image processing and machine learning to classify banana ripeness. |
+| **MitraStock** | Web-based inventory and distribution management system. |
+| **Barudak Well** | Fashion e-commerce website concept. |
+
+## `04 / GITHUB STATISTICS`
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=DekhaRohansyah&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A970FF&icon_color=A970FF" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DekhaRohansyah&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A970FF" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=DekhaRohansyah&theme=tokyonight&hide_border=true&background=0D1117&ring=A970FF&fire=A970FF&currStreakLabel=A970FF" />
+
+</div>
+
+## `05 / CONNECT WITH ME`
+
+<div align="center">
+
+<a href="https://github.com/DekhaRohansyah">
+<img src="https://img.shields.io/badge/GitHub-DekhaRohansyah-181717?style=for-the-badge&logo=github" />
+</a>
+
+</div>
 
 ---
 
-### 📌 Featured Projects
+<div align="center">
 
-| Project | Description | Technologies |
-|---|---|---|
-| MitraStock | Inventory & Supply Chain Management System | PHP, MySQL |
-| Banana Ripeness Detection | Image Processing & Classification | Python, OpenCV, Machine Learning |
-| Barudak Well | Fashion E-Commerce Website | HTML, CSS, JavaScript |
+### `「 THANK YOU FOR VISITING 」`
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=100&section=footer" />
 
-### 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-### 🤝 Connect With Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/USERNAME)
-
----
-
-<p align="center">
-  <i>"Building, learning, and creating something meaningful."</i>
-</p>
+</div>
